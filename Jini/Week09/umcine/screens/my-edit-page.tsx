@@ -9,7 +9,7 @@ import {
 import Link from "next/link";
 import { useQuery } from "@tanstack/react-query";
 
-import { getMe } from "../api/members/me";
+import { getMe } from "../services/members/me";
 import { useUpdateMeMutation } from "../hooks/use-update-me-mutation";
 
 // 서버와 브라우저의 첫 렌더링 결과를 일치시키기 위한 함수

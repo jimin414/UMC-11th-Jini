@@ -4,7 +4,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useQuery } from "@tanstack/react-query";
-import { getMe } from "../../api/members/me";
+import { getMe } from "../../services/members/me";
 import { useAuthStore } from "../../stores/auth-store";
 
 export default function Header() {

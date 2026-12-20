@@ -12,7 +12,7 @@ import {
   createFavorite,
   deleteFavorite,
   getFavorite,
-} from "../api/favorites";
+} from "../services/favorites";
 import { useAuthStore } from "../stores/auth-store";
 import { cn } from "../utils/cn";
 

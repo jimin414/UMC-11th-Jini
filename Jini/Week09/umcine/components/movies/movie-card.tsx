@@ -3,7 +3,7 @@ import Link from "next/link";
 
 import { getTmdbPosterUrl } from "../../utils/movies/tmdb-image";
 import { BookmarkButton } from "../bookmark-button";
-import type { TmdbMovieListItem } from "../../api/movies/models";
+import type { TmdbMovieListItem } from "../../services/movies/models";
 
 interface MovieCardProps {
   movie: TmdbMovieListItem;

@@ -9,13 +9,13 @@ import {
 } from "@tanstack/react-query";
 import { useRouter } from "next/navigation";
 
-import { getMe } from "../api/members/me";
+import { getMe } from "../services/members/me";
 import {
   getMemberRatings,
   createRating,
   updateRating,
   deleteRating,
-} from "../api/ratings";
+} from "../services/ratings";
 import { useAuthStore } from "../stores/auth-store";
 
 interface RatingSectionProps {

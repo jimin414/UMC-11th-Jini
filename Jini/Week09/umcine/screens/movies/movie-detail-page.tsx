@@ -6,7 +6,7 @@ import { useParams } from "next/navigation";
 import { useQuery } from "@tanstack/react-query";
 
 import { BookmarkButton } from "../../components/bookmark-button";
-import { getMovieDetail } from "../../api/movies/get-movie-detail";
+import { getMovieDetail } from "../../services/movies/get-movie-detail";
 import {
   getTmdbPosterUrl,
   getTmdbBackdropUrl,

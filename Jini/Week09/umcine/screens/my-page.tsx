@@ -4,8 +4,8 @@
 import Link from "next/link";
 import { useQuery } from "@tanstack/react-query";
 
-import { getMe } from "../api/members/me";
-import { getFavorites } from "../api/favorites";
+import { getMe } from "../services/members/me";
+import { getFavorites } from "../services/favorites";
 import { FavoriteMovieCard } from "../components/movies/favorite-movie-card";
 import { useAuthStore } from "../stores/auth-store";
 

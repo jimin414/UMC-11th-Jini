@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useQuery } from "@tanstack/react-query";
 
-import { getMovieDetail } from "../../api/movies/get-movie-detail";
+import { getMovieDetail } from "../../services/movies/get-movie-detail";
 import { getTmdbPosterUrl } from "../../utils/movies/tmdb-image";
 import { BookmarkButton } from "../bookmark-button";
 
